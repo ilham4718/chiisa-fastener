@@ -1,0 +1,9 @@
+﻿# log & sampah runtime
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# arsip lokal
+_backup/
+edge_test/
