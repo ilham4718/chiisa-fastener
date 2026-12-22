@@ -51,4 +51,6 @@ dist/chiisa_fastener_v0.1.0.rbz
 
 ## Lisensi
 
-Belum ditetapkan. Untuk sekarang semua hak dipegang penulis.
+MIT, lihat [LICENSE](LICENSE). Bebas dipakai, diubah, dan dibagikan asal atribusi dipertahankan.
+
+Plugin ini tidak resmi dan tidak berafiliasi dengan Trimble Inc. atau SketchUp. Merek dan data katalog yang disebut adalah milik pemiliknya masing-masing.
